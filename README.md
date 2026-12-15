@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Cec%C3%ADlia%20Santos&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Cecília Santos"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=7EE7C7&center=true&vCenter=true&width=600&height=36&lines=Engenharia+de+Software+%C2%B7+UnB;Sistemas+embarcados+e+foguetes+%F0%9F%9A%80;Programa%C3%A7%C3%A3o+competitiva;C%2C+C%2B%2B%2C+Python+e+Java" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=7EE7C7&center=true&vCenter=true&width=600&height=36&lines=Engenharia+de+Software+%C2%B7+UnB;Sistemas+embarcados+e+de+sensoriamento;Programa%C3%A7%C3%A3o+competitiva;C%2C+C%2B%2B%2C+Python+e+Java" alt="Typing SVG" />
 
 <br/>
 
