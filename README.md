@@ -21,7 +21,7 @@ Estudante de **Engenharia de Software na UnB** (4º semestre), com interesse em 
 ### Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,git,arduino" alt="Stack"/>
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,py,git,arduino" alt="Stack"/>
 </div>
 
 ### Projetos
