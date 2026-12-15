@@ -14,17 +14,17 @@
 
 <br/>
 
-### 👩‍💻 Sobre mim
+### Sobre mim
 
 Estudante de **Engenharia de Software na UnB** (4º semestre), com interesse em programação competitiva e sistemas embarcados.
 
-### 🛠️ Stack
+### Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,c,cpp,java,git,github,arduino,vscode" alt="Stack"/>
 </div>
 
-### 🚀 Projetos
+### Projetos
 
 <table>
   <tr>
