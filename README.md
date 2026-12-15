@@ -29,8 +29,8 @@ Estudante de **Engenharia de Software na UnB** (4º semestre), com interesse em 
 <table>
   <tr>
     <td><a href="https://github.com/ceciliamzs/aplicacao-controle-financeiro-poo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ceciliamzs&repo=aplicacao-controle-financeiro-poo&bg_color=0d1117&title_color=7EE7C7&text_color=c9d1d9&icon_color=7EE7C7&border_color=30363d" alt="aplicacao-controle-financeiro-poo"/></a></td>
-    <td><a href="https://github.com/ceciliamzs/calculadora-em-c"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ceciliamzs&repo=calculadora-em-c&bg_color=0d1117&title_color=7EE7C7&text_color=c9d1d9&icon_color=7EE7C7&border_color=30363d" alt="calculadora-em-c"/></a></td>
     <td><a href="https://github.com/ceciliamzs/trainee-crt-hybrid-rocket-telemetry"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ceciliamzs&repo=trainee-crt-hybrid-rocket-telemetry&bg_color=0d1117&title_color=7EE7C7&text_color=c9d1d9&icon_color=7EE7C7&border_color=30363d" alt="trainee-crt-hybrid-rocket-telemetry"/></a></td>
+    <td><a href="https://github.com/ceciliamzs/calculadora-em-c"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ceciliamzs&repo=calculadora-em-c&bg_color=0d1117&title_color=7EE7C7&text_color=c9d1d9&icon_color=7EE7C7&border_color=30363d" alt="calculadora-em-c"/></a></td>
   </tr>
 </table>
 
