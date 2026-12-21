@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/cec%C3%ADliamzsantos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://busca-cv-lattes.cnpq.br/curriculo/5378407798111940"><img src="https://img.shields.io/badge/Lattes-1F4E79?style=for-the-badge" alt="Lattes"/></a>
+<a href="mailto:ceciliamzsantos@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <img src="https://komarev.com/ghpvc/?username=ceciliamzs&label=Visitas&color=7EE7C7&style=for-the-badge" alt="Visitas"/>
 
 </div>
@@ -37,7 +37,4 @@ Estudante de **Engenharia de Software na UnB** (4º semestre), com interesse em 
 
 <div align="center">
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=ceciliamzs&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7EE7C7&text_color=c9d1d9&icon_color=7EE7C7" alt="Estatísticas"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ceciliamzs&layout=compact&hide_border=true&bg_color=0d1117&title_color=7EE7C7&text_color=c9d1d9" alt="Linguagens mais usadas"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=90&section=footer" width="100%" alt=""/>
+  <img height="150" src="
